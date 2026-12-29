@@ -1,0 +1,83 @@
+---
+const pillars = [
+  {
+    title: 'Local Tech Retention',
+    body: 'High-wage software and GIS roles stay in Greater Minnesota instead of migrating to the coasts. Spatialytics and related tools are built here on purpose.'
+  },
+  {
+    title: 'Advocacy Through Data',
+    body: 'Maps and evidence that support social sustainability — clearer public decisions, stronger communities, and stories that still keep the human at the center.'
+  },
+  {
+    title: 'Circular Commerce',
+    body: 'Print-on-demand apparel means zero overstock waste. A portion of every Grit & Grace sale flows outward to people who need support right now.'
+  },
+  {
+    title: 'Financial Agency',
+    body: 'AskBen exists so more people can see their money clearly and act with judgment instead of overwhelm — small leaks stop sinking ships.'
+  },
+  {
+    title: 'Place-Based Intelligence',
+    body: 'Hyper-local site scores, terrain, and economic layers help operators, nonprofits and cities understand where they are and what to do next.'
+  },
+  {
+    title: 'Education & Systems',
+    body: 'PhD path in Social Policy + Geospatial Analysis. Long-term work that turns insight into durable policy and advocacy capacity.'
+  }
+];
+---
+<section id="impact" class="section impact">
+  <div class="container">
+    <h2 class="section-title">Sustainability & Impact</h2>
+    <p class="section-lead">
+      Not just products — a pattern of building that keeps value local, reduces waste, and uses technology in service of people and place.
+    </p>
+
+    <div class="grid-2">
+      {pillars.map((p) => (
+        <article class="glass impact-card">
+          <h3>{p.title}</h3>
+          <p>{p.body}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="impact-footer glass">
+      <p>
+        <strong>Build · Innovate · Serve</strong><br />
+        From the Brainerd Lakes area outward — software, maps, apparel and tools that leave places stronger than we found them.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .impact-card {
+    padding: 1.4rem 1.35rem;
+  }
+  .impact-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--teal);
+    margin-bottom: 0.45rem;
+  }
+  .impact-card p {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .impact-footer {
+    margin-top: 2rem;
+    padding: 1.5rem 1.75rem;
+    text-align: center;
+  }
+  .impact-footer p {
+    font-size: 1.05rem;
+    color: var(--cream);
+    line-height: 1.7;
+  }
+  .impact-footer strong {
+    color: var(--gold);
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+  }
+</style>

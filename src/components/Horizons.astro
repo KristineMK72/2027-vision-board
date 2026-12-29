@@ -1,0 +1,52 @@
+---
+const horizons = [
+  {
+    title: 'PhD in Social Policy',
+    body: 'Social Policy · Public Affairs · Geospatial Analysis · Social Justice. The long game for systems-level advocacy.'
+  },
+  {
+    title: 'Home, Family & Connection',
+    body: 'A warm lakeside home, fire under the stars, and space for the people who matter most. Grounded in Minnesota roots.'
+  },
+  {
+    title: 'Global Exploration',
+    body: 'Passport ready. Coastal towns, new cultures, and the freedom to move while the businesses keep running.'
+  },
+  {
+    title: 'Health, Confidence & Well-being',
+    body: 'Strength, mobility, consistency. The energy that fuels every other ambition — sneakers on, water bottle full.'
+  }
+];
+---
+<section id="horizons" class="section">
+  <div class="container">
+    <h2 class="section-title">Horizons</h2>
+    <p class="section-lead">
+      The personal chapters that sit beside the products — education, home, travel, and the body that carries it all.
+    </p>
+    <div class="grid-2">
+      {horizons.map((h) => (
+        <article class="glass horizon-card">
+          <h3>{h.title}</h3>
+          <p>{h.body}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .horizon-card {
+    padding: 1.4rem 1.35rem;
+  }
+  .horizon-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--amber);
+    margin-bottom: 0.4rem;
+  }
+  .horizon-card p {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+</style>
