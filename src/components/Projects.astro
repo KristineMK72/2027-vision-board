@@ -1,0 +1,132 @@
+---
+const projects = [
+  {
+    name: 'Spatialytics',
+    tag: 'GIS + Advocacy',
+    tagClass: 'tag-teal',
+    desc: 'Advocacy through spatial intelligence. Hyper-local maps, site scoring, PostGIS, and tools that keep high-value tech work in Greater Minnesota.',
+    href: 'https://spatialytics.space/',
+    stack: 'Astro · Next.js · TypeScript · PostGIS'
+  },
+  {
+    name: 'AskBen',
+    tag: 'FinTech SaaS',
+    tagClass: 'tag-gold',
+    desc: 'Financial triage with judgment. AI-powered clarity for bills, goals, forecasting and achievements — guided by a colonial Franklin spirit.',
+    href: 'https://www.askben.buzz/',
+    stack: 'Next.js · TypeScript · Supabase · Stripe'
+  },
+  {
+    name: 'Grit & Grace',
+    tag: 'E-commerce',
+    tagClass: 'tag-violet',
+    desc: 'Faith · Freedom · Purpose. Apparel that carries both grit and grace. 10% of every sale supports someone else keeping going.',
+    href: 'https://gritandgrace.buzz/',
+    stack: 'Next.js · TypeScript · Printful · Stripe'
+  },
+  {
+    name: 'The Resilient Voice',
+    tag: 'Apparel Brand',
+    tagClass: 'tag-coral',
+    desc: 'Collections: Saved By Grace, Resilience Rising, Warrior Spirit, Everyday Armor. Motivational Printful-powered storefront.',
+    href: 'https://the-resilient-voice.vercel.app/',
+    stack: 'Next.js · TypeScript · Printful'
+  },
+  {
+    name: 'Aperture',
+    tag: 'Impact SaaS',
+    tagClass: 'tag-cyan',
+    desc: 'Mental health, bullying & suicide prevention tools + Census ACS data for schools and agencies. Private, Vercel-ready.',
+    href: 'https://github.com/KristineMK72',
+    stack: 'Next.js · TypeScript · Census ACS'
+  },
+  {
+    name: 'Storm IQ',
+    tag: 'Weather Intel',
+    tagClass: 'tag-teal',
+    desc: 'HRRR and local forecasting experiments. Practical weather intelligence built for operators who need clear next steps.',
+    href: 'https://github.com/KristineMK72',
+    stack: 'Python · Data pipelines · Maps'
+  },
+  {
+    name: 'Best In Lawn',
+    tag: 'Local Service',
+    tagClass: 'tag-gold',
+    desc: 'Lawn · Cabin · Property Care. Supporting the Build · Innovate · Serve ethos with real local presence.',
+    href: 'https://github.com/KristineMK72/best-in-lawn',
+    stack: 'Astro · Local ops'
+  },
+  {
+    name: 'LocalPress',
+    tag: 'Civic Media',
+    tagClass: 'tag-violet',
+    desc: 'Local storytelling and press tools that surface place-based narratives and strengthen community voice.',
+    href: 'https://github.com/KristineMK72',
+    stack: 'Astro · Content'
+  }
+];
+---
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title">What We’ve Built</h2>
+    <p class="section-lead">
+      Real products shipping from the Brainerd Lakes area — software, maps, apparel, and tools that keep high-value work local while serving wider impact.
+    </p>
+
+    <div class="grid-2">
+      {projects.map((p) => (
+        <article class="glass project-card">
+          <div class="card-top">
+            <span class={`tag ${p.tagClass}`}>{p.tag}</span>
+            <span class="stack">{p.stack}</span>
+          </div>
+          <h3>{p.name}</h3>
+          <p>{p.desc}</p>
+          <a href={p.href} target="_blank" rel="noopener" class="card-link">
+            Open project →
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .project-card {
+    padding: 1.5rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .stack {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  .project-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: var(--cream);
+  }
+  .project-card p {
+    font-size: 0.95rem;
+    color: var(--muted);
+    flex-grow: 1;
+  }
+  .card-link {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gold);
+    margin-top: 0.35rem;
+  }
+  .card-link:hover {
+    text-decoration: underline;
+  }
+</style>

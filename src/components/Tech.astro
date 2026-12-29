@@ -1,0 +1,45 @@
+---
+const stack = [
+  { name: 'Astro', why: 'Blazing static sites with islands — used for Spatialytics and this board' },
+  { name: 'Next.js', why: 'App Router + TypeScript for AskBen, Grit & Grace, Resilient Voice, Aperture' },
+  { name: 'TypeScript', why: 'End-to-end type safety across every product and shared utilities' },
+  { name: 'Supabase', why: 'Auth, Postgres, real-time and storage for AskBen and future SaaS' },
+  { name: 'PostGIS + QGIS', why: 'Spatial analysis, site scoring, hyper-local intelligence pipelines' },
+  { name: 'Vercel', why: 'Instant previews, edge, and production for every project' },
+  { name: 'Stripe + Printful', why: 'Payments and print-on-demand that scale without inventory risk' },
+  { name: 'Python / R', why: 'Weather models (HRRR), rayshader 3D terrain, economic dashboards' }
+];
+---
+<section id="tech" class="section">
+  <div class="container">
+    <h2 class="section-title">The Stack Behind the Vision</h2>
+    <p class="section-lead">
+      Modern tools chosen for speed, clarity, and the ability to ship alone or with small teams — while staying grounded in real Minnesota impact.
+    </p>
+
+    <div class="grid-3">
+      {stack.map((s) => (
+        <div class="glass tech-card">
+          <h3>{s.name}</h3>
+          <p>{s.why}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .tech-card {
+    padding: 1.35rem 1.25rem;
+  }
+  .tech-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+  }
+  .tech-card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+</style>
