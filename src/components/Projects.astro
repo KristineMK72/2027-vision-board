@@ -4,6 +4,7 @@ const projects = [
     name: 'Spatialytics',
     tag: 'GIS + Advocacy',
     tagClass: 'tag-teal',
+    emoji: '🗺️',
     desc: 'Advocacy through spatial intelligence. Hyper-local maps, site scoring, PostGIS, and tools that keep high-value tech work in Greater Minnesota.',
     href: 'https://spatialytics.space/',
     stack: 'Astro · Next.js · TypeScript · PostGIS'
@@ -12,7 +13,8 @@ const projects = [
     name: 'AskBen',
     tag: 'FinTech SaaS',
     tagClass: 'tag-gold',
-    desc: 'Financial triage with judgment. AI-powered clarity for bills, goals, forecasting and achievements — guided by a colonial Franklin spirit.',
+    emoji: '🏛️',
+    desc: 'Meet Ben — colonial Franklin with judgment. AI-powered financial triage for bills, goals, forecasting and achievements. Money clarity without the powdered-wig lecture.',
     href: 'https://www.askben.buzz/',
     stack: 'Next.js · TypeScript · Supabase · Stripe'
   },
@@ -20,47 +22,53 @@ const projects = [
     name: 'Grit & Grace',
     tag: 'E-commerce',
     tagClass: 'tag-violet',
-    desc: 'Faith · Freedom · Purpose. Apparel that carries both grit and grace. 10% of every sale supports someone else keeping going.',
+    emoji: '✝️',
+    desc: 'Faith · Freedom · Purpose. The Grit & Grace mark carries both strength and softness. Apparel that speaks life — and 10% of every sale supports someone else keeping going.',
     href: 'https://gritandgrace.buzz/',
     stack: 'Next.js · TypeScript · Printful · Stripe'
-  },
-  {
-    name: 'The Resilient Voice',
-    tag: 'Apparel Brand',
-    tagClass: 'tag-coral',
-    desc: 'Collections: Saved By Grace, Resilience Rising, Warrior Spirit, Everyday Armor. Motivational Printful-powered storefront.',
-    href: 'https://the-resilient-voice.vercel.app/',
-    stack: 'Next.js · TypeScript · Printful'
   },
   {
     name: 'Aperture',
     tag: 'Impact SaaS',
     tagClass: 'tag-cyan',
-    desc: 'Mental health, bullying & suicide prevention tools + Census ACS data for schools and agencies. Private, Vercel-ready.',
-    href: 'https://github.com/KristineMK72',
+    emoji: '🔎',
+    desc: 'Mental health, bullying & suicide prevention tools + Census ACS data for schools and agencies. Built private and Vercel-ready for real institutional use.',
+    href: 'https://github.com/KristineMK72/aperture',
     stack: 'Next.js · TypeScript · Census ACS'
   },
   {
     name: 'Storm IQ',
     tag: 'Weather Intel',
     tagClass: 'tag-teal',
-    desc: 'HRRR and local forecasting experiments. Practical weather intelligence built for operators who need clear next steps.',
+    emoji: '⛈️',
+    desc: 'HRRR and local forecasting experiments. Practical weather intelligence with clear next steps for operators — maps, alerts, and actionable insight.',
     href: 'https://github.com/KristineMK72',
     stack: 'Python · Data pipelines · Maps'
   },
   {
-    name: 'Best In Lawn',
-    tag: 'Local Service',
+    name: 'ShiftSprout',
+    tag: 'Workforce OS',
     tagClass: 'tag-gold',
-    desc: 'Lawn · Cabin · Property Care. Supporting the Build · Innovate · Serve ethos with real local presence.',
-    href: 'https://github.com/KristineMK72/best-in-lawn',
-    stack: 'Astro · Local ops'
+    emoji: '🌱',
+    desc: 'Lean workforce and ops tools for rural operators. Scheduling, jobs, and maps designed for Greater Minnesota small businesses.',
+    href: 'https://github.com/KristineMK72',
+    stack: 'TypeScript · Maps · Ops'
+  },
+  {
+    name: 'Native Nations History Map',
+    tag: 'Cultural GIS',
+    tagClass: 'tag-violet',
+    emoji: '🪶',
+    desc: 'Interactive map and storytelling for Native Nations history and place. Mobile-friendly spatial narrative built for education and awareness.',
+    href: 'https://github.com/KristineMK72',
+    stack: 'Astro · Maps · Content'
   },
   {
     name: 'LocalPress',
     tag: 'Civic Media',
-    tagClass: 'tag-violet',
-    desc: 'Local storytelling and press tools that surface place-based narratives and strengthen community voice.',
+    tagClass: 'tag-coral',
+    emoji: '📰',
+    desc: 'Local storytelling and press tools that surface place-based narratives and strengthen community voice across the lakes region.',
     href: 'https://github.com/KristineMK72',
     stack: 'Astro · Content'
   }
@@ -80,7 +88,10 @@ const projects = [
             <span class={`tag ${p.tagClass}`}>{p.tag}</span>
             <span class="stack">{p.stack}</span>
           </div>
-          <h3>{p.name}</h3>
+          <h3>
+            <span class="emoji" aria-hidden="true">{p.emoji}</span>
+            {p.name}
+          </h3>
           <p>{p.desc}</p>
           <a href={p.href} target="_blank" rel="noopener" class="card-link">
             Open project →
@@ -114,6 +125,13 @@ const projects = [
     font-family: var(--font-display);
     font-size: 1.35rem;
     color: var(--cream);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .emoji {
+    font-size: 1.25rem;
+    line-height: 1;
   }
   .project-card p {
     font-size: 0.95rem;
