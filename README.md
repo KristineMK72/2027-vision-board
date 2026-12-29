@@ -2,32 +2,45 @@
 
 **Dream. Plan. Build.**
 
-A single-page vision board for 2027 — purpose, freedom, and impact.
+Immersive Astro site for the 2027 vision — purpose, freedom, impact, sustainability, and the real products shipping from Greater Minnesota.
 
-## Live Site
+## Live
 
-Once deployed on Vercel: `https://2027-vision-board.vercel.app` (or your custom domain).
+Once deployed: [2027-vision-board on Vercel](https://2027-vision-board-eta.vercel.app)
 
-## What's Included
+## Stack
 
-- Full vision-board collage image
-- Links to live projects:
-  - [Spatialytics](https://spatialytics.space/)
-  - [AskBen](https://www.askben.buzz/)
-  - [Grit & Grace](https://gritandgrace.buzz/)
-  - [The Resilient Voice](https://the-resilient-voice.vercel.app/)
-  - Storm IQ & Best In Lawn
-- Personal horizons: PhD path, home & family, global exploration, health
+- **Astro 5** (static, islands architecture)
+- TypeScript
+- Pure CSS (cosmic gradients, glassmorphism, smooth motion)
+- No client JS required for the core experience
 
-## Deploy
+## Sections
 
-This is a static site. Connect the repo to Vercel and it will deploy automatically on every push to `main`.
+1. **Hero** — 2027 title + vision-board collage
+2. **Projects** — Spatialytics, AskBen, Grit & Grace, The Resilient Voice, Aperture, Storm IQ, Best In Lawn, LocalPress
+3. **Tech Stack** — Astro, Next.js, TypeScript, Supabase, PostGIS, Vercel, Stripe/Printful, Python/R
+4. **Sustainability & Impact** — local tech retention, advocacy through data, circular commerce, financial agency, place-based intelligence, education
+5. **Horizons** — PhD path, home & family, global exploration, health
+
+## Develop
 
 ```bash
-npx vercel --prod
+npm install
+npm run dev
 ```
 
-Or just link the GitHub repo in the Vercel dashboard.
+## Build
+
+```bash
+npm run build
+```
+
+Output lands in `dist/`. Vercel auto-detects Astro and deploys on every push to `main`.
+
+## Vision Board Image
+
+Place `vision-board.jpg` in `/public` so the hero and download button work.
 
 ---
 
