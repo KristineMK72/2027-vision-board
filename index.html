@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027 Vision Board — Dream. Plan. Build.</title>
+  <meta name="description" content="Kristine's 2027 Vision Board: Spatialytics, AskBen, Grit & Grace, purpose, freedom and impact.">
+  <meta name="theme-color" content="#0d1b2a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-soft: #e8c872;
+      --warm: #e8a87c;
+      --navy: #0d1b2a;
+      --navy-mid: #1b3a4b;
+      --parchment: #f5e6c8;
+      --cream: #faf6f0;
+      --text: #f8f1e3;
+      --muted: #c4b8a0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--navy);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.35), transparent),
+        radial-gradient(1px 1px at 60% 70%, rgba(255,255,255,0.25), transparent),
+        radial-gradient(1.5px 1.5px at 80% 20%, rgba(212,175,55,0.4), transparent),
+        radial-gradient(1px 1px at 40% 80%, rgba(255,255,255,0.2), transparent);
+      background-size: 100% 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+    }
+    .wrap { position: relative; z-index: 1; }
+    header {
+      text-align: center;
+      padding: 3rem 1.25rem 1.5rem;
+    }
+    header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(3.2rem, 10vw, 5.5rem);
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      text-shadow: 0 0 40px rgba(212,175,55,0.35);
+      line-height: 1;
+    }
+    header .subtitle {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.15rem, 3vw, 1.5rem);
+      color: var(--parchment);
+      margin-top: 0.6rem;
+      opacity: 0.95;
+    }
+    header .tagline {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem 2rem;
+    }
+    .hero-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(212,175,55,0.55);
+      box-shadow:
+        0 25px 80px rgba(0,0,0,0.55),
+        0 0 0 1px rgba(212,175,55,0.15),
+        inset 0 0 60px rgba(212,175,55,0.05);
+    }
+    .hero-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-top: 1.25rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.65rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #c9a227);
+      color: var(--navy);
+      box-shadow: 0 4px 20px rgba(212,175,55,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(212,175,55,0.45);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--gold-soft);
+      border: 1px solid rgba(212,175,55,0.5);
+    }
+    .btn-ghost:hover {
+      background: rgba(212,175,55,0.12);
+      transform: translateY(-2px);
+    }
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    section h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.75rem;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      position: relative;
+      display: inline-block;
+    }
+    section h2::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: -6px;
+      width: 60%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+    }
+    .pillar {
+      background: rgba(245,230,200,0.08);
+      border: 1px solid rgba(212,175,55,0.28);
+      color: var(--parchment);
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .pillar:hover {
+      background: rgba(212,175,55,0.15);
+      border-color: var(--gold);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid rgba(212,175,55,0.22);
+      border-radius: 14px;
+      padding: 1.4rem 1.35rem;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+      backdrop-filter: blur(8px);
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212,175,55,0.55);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+    }
+    .card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.25rem;
+      color: var(--warm);
+      margin-bottom: 0.45rem;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.88rem;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .card a:hover {
+      color: var(--gold-soft);
+      border-bottom-color: var(--gold-soft);
+    }
+    .card a::after { content: '→'; }
+    footer {
+      text-align: center;
+      padding: 3.5rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer .final {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+    footer .repo {
+      margin-top: 1.25rem;
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--gold-soft); }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    header, .hero, section {
+      animation: fadeUp 0.7s ease-out both;
+    }
+    .hero { animation-delay: 0.1s; }
+    section:nth-of-type(1) { animation-delay: 0.2s; }
+    section:nth-of-type(2) { animation-delay: 0.3s; }
+    section:nth-of-type(3) { animation-delay: 0.4s; }
+    @media (max-width: 600px) {
+      header { padding-top: 2rem; }
+      section { padding: 1.75rem 1rem; }
+      .card { padding: 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>2027</h1>
+      <p class="subtitle">My Next Chapter</p>
+      <p class="tagline">Dream · Plan · Build</p>
+    </header>
+
+    <div class="hero">
+      <div class="hero-frame">
+        <img src="vision-board.jpg" alt="2027 Vision Board — Spatialytics, AskBen, Grit & Grace, home, health, exploration and purpose" width="1200" height="675" loading="eager">
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="vision-board.jpg" download="2027-Vision-Board.jpg">Download Board</a>
+        <a class="btn btn-ghost" href="#projects">Explore Projects</a>
+      </div>
+    </div>
+
+    <section>
+      <h2 style="text-align:center; display:block; margin-left:auto; margin-right:auto;">The Pillars</h2>
+      <div class="pillars">
+        <span class="pillar">Entrepreneurship & Innovation</span>
+        <span class="pillar">Financial Independence & Philanthropy</span>
+        <span class="pillar">Education & Advocacy</span>
+        <span class="pillar">Home, Family & Connection</span>
+        <span class="pillar">Global Exploration</span>
+        <span class="pillar">Health, Confidence & Well-being</span>
+        <span class="pillar">Build · Innovate · Serve</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>What We’ve Built</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Spatialytics</h3>
+          <p>Advocacy Through Spatial Intelligence. GIS, maps, site scoring and hyper-local tools for Greater Minnesota and mission-driven partners.</p>
+          <a href="https://spatialytics.space/" target="_blank" rel="noopener">Visit Spatialytics</a>
+        </article>
+        <article class="card">
+          <h3>AskBen</h3>
+          <p>Financial Triage with Judgment. AI-powered money clarity, bills, goals and forecasting — guided by a colonial Franklin spirit.</p>
+          <a href="https://www.askben.buzz/" target="_blank" rel="noopener">Open AskBen</a>
+        </article>
+        <article class="card">
+          <h3>Grit &amp; Grace</h3>
+          <p>Faith · Freedom · Purpose. Apparel and messaging that carries both grit and grace. 10% of sales supports others.</p>
+          <a href="https://gritandgrace.buzz/" target="_blank" rel="noopener">Shop Grit &amp; Grace</a>
+        </article>
+        <article class="card">
+          <h3>The Resilient Voice</h3>
+          <p>Motivational collections: Saved By Grace, Resilience Rising, Warrior Spirit, Everyday Armor. Printful-powered.</p>
+          <a href="https://the-resilient-voice.vercel.app/" target="_blank" rel="noopener">Explore Collections</a>
+        </article>
+        <article class="card">
+          <h3>Storm IQ</h3>
+          <p>Weather intelligence and data tools — HRRR and local forecasting experiments built for practical use.</p>
+          <a href="https://github.com/KristineMK72" target="_blank" rel="noopener">GitHub Projects</a>
+        </article>
+        <article class="card">
+          <h3>Best In Lawn</h3>
+          <p>Lawn · Cabin · Property Care. Local service brand supporting the Build · Innovate · Serve ethos.</p>
+          <a href="https://github.com/KristineMK72/best-in-lawn" target="_blank" rel="noopener">View Project</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Horizons</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>PhD in Social Policy</h3>
+          <p>Social Policy · Public Affairs · Geospatial Analysis · Social Justice. Building the foundation for deeper advocacy and systems-level impact.</p>
+        </article>
+        <article class="card">
+          <h3>Home, Family &amp; Connection</h3>
+          <p>A warm lakeside home, fire under the stars, space for the people who matter most. Grounded in Minnesota roots with room to grow.</p>
+        </article>
+        <article class="card">
+          <h3>Global Exploration</h3>
+          <p>Passport ready. Coastal towns, new cultures, and the freedom to move while the businesses run.</p>
+        </article>
+        <article class="card">
+          <h3>Health, Confidence &amp; Well-being</h3>
+          <p>Strength, mobility, consistency. Sneakers on, water bottle full, kettlebell ready — energy that fuels everything else.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p class="final">A life of purpose, freedom and impact. ♥</p>
+      <p>Dream. Plan. Build. — 2027</p>
+      <p class="repo">
+        <a href="https://github.com/KristineMK72/2027-vision-board" target="_blank" rel="noopener">View source on GitHub</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
