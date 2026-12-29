@@ -1,0 +1,117 @@
+---
+---
+<section id="about" class="section about">
+  <div class="container">
+    <h2 class="section-title">About</h2>
+    <div class="about-grid">
+      <div class="about-main glass">
+        <p class="name">Kristine Kahler</p>
+        <p class="role">GIS Specialist · Full-Stack Builder · Greater Minnesota</p>
+        <p class="bio">
+          I build software, maps, and brands that keep high-value work in the Brainerd Lakes area while serving wider impact. 
+          My work sits at the intersection of spatial intelligence, practical SaaS, and advocacy — from hyper-local site scoring 
+          and financial triage tools to apparel that carries both grit and grace.
+        </p>
+        <p class="bio">
+          Currently focused on Spatialytics (advocacy through spatial intelligence), AskBen (financial triage with judgment), 
+          and a longer path toward a PhD in Social Policy with a geospatial lens. I care about systems that leave places 
+          stronger than we found them.
+        </p>
+      </div>
+      <div class="credentials">
+        <div class="cred glass">
+          <h3>Current Focus</h3>
+          <ul>
+            <li>Handshake AI — GIS Specialist</li>
+            <li>Spatialytics — Founder / Builder</li>
+            <li>AskBen — FinTech SaaS</li>
+            <li>Grit &amp; Grace — Apparel &amp; Impact</li>
+          </ul>
+        </div>
+        <div class="cred glass">
+          <h3>Core Strengths</h3>
+          <ul>
+            <li>GIS · PostGIS · QGIS · Spatial Analysis</li>
+            <li>Next.js · Astro · TypeScript · Supabase</li>
+            <li>Product design for rural &amp; mission-driven operators</li>
+            <li>Local economic development &amp; advocacy tooling</li>
+          </ul>
+        </div>
+        <div class="cred glass">
+          <h3>Horizon</h3>
+          <ul>
+            <li>PhD path — Social Policy + Geospatial Analysis</li>
+            <li>Scale tools that retain tech talent in Greater Minnesota</li>
+            <li>Home, family, health, and purposeful exploration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+  @media (min-width: 900px) {
+    .about-grid {
+      grid-template-columns: 1.4fr 1fr;
+      align-items: start;
+    }
+  }
+  .about-main {
+    padding: 1.75rem 1.6rem;
+  }
+  .name {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    color: var(--gold);
+    margin-bottom: 0.35rem;
+  }
+  .role {
+    font-size: 0.95rem;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    margin-bottom: 1.25rem;
+  }
+  .bio {
+    font-size: 1.02rem;
+    color: var(--cream);
+    opacity: 0.92;
+    margin-bottom: 1rem;
+    line-height: 1.7;
+  }
+  .bio:last-child {
+    margin-bottom: 0;
+  }
+  .credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .cred {
+    padding: 1.25rem 1.3rem;
+  }
+  .cred h3 {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    color: var(--gold);
+    margin-bottom: 0.65rem;
+  }
+  .cred ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .cred li {
+    font-size: 0.92rem;
+    color: var(--muted);
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(240, 193, 75, 0.12);
+  }
+  .cred li:last-child {
+    border-bottom: none;
+  }
+</style>
