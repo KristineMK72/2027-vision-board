@@ -5,18 +5,30 @@
     <h2 class="section-title">About</h2>
     <div class="about-grid">
       <div class="about-main glass">
-        <p class="name">Kristine Kahler</p>
-        <p class="role">GIS Specialist · Full-Stack Builder · Greater Minnesota</p>
-        <p class="bio">
-          I build software, maps, and brands that keep high-value work in the Brainerd Lakes area while serving wider impact. 
-          My work sits at the intersection of spatial intelligence, practical SaaS, and advocacy — from hyper-local site scoring 
-          and financial triage tools to apparel that carries both grit and grace.
-        </p>
-        <p class="bio">
-          Currently focused on Spatialytics (advocacy through spatial intelligence), AskBen (financial triage with judgment), 
-          and a longer path toward a PhD in Social Policy with a geospatial lens. I care about systems that leave places 
-          stronger than we found them.
-        </p>
+        <div class="photo-wrap">
+          <img
+            src="https://raw.githubusercontent.com/KristineMK72/2027-vision-board/main/DC398137-24AA-4D44-AAE9-46377C7B9DB4.png"
+            alt="Kristine Kahler"
+            class="portrait"
+            width="400"
+            height="400"
+            loading="lazy"
+          />
+        </div>
+        <div class="about-text">
+          <p class="name">Kristine Kahler</p>
+          <p class="role">GIS Specialist · Full-Stack Builder · Greater Minnesota</p>
+          <p class="bio">
+            I build software, maps, and brands that keep high-value work in the Brainerd Lakes area while serving wider impact.
+            My work sits at the intersection of spatial intelligence, practical SaaS, and advocacy — from hyper-local site scoring
+            and financial triage tools to apparel that carries both grit and grace.
+          </p>
+          <p class="bio">
+            Currently focused on Spatialytics (advocacy through spatial intelligence), AskBen (financial triage with judgment),
+            and a longer path toward a PhD in Social Policy with a geospatial lens. I care about systems that leave places
+            stronger than we found them.
+          </p>
+        </div>
       </div>
       <div class="credentials">
         <div class="cred glass">
@@ -25,7 +37,7 @@
             <li>Handshake AI — GIS Specialist</li>
             <li>Spatialytics — Founder / Builder</li>
             <li>AskBen — FinTech SaaS</li>
-            <li>Grit &amp; Grace — Apparel &amp; Impact</li>
+            <li>Grit & Grace — Apparel & Impact</li>
           </ul>
         </div>
         <div class="cred glass">
@@ -33,8 +45,8 @@
           <ul>
             <li>GIS · PostGIS · QGIS · Spatial Analysis</li>
             <li>Next.js · Astro · TypeScript · Supabase</li>
-            <li>Product design for rural &amp; mission-driven operators</li>
-            <li>Local economic development &amp; advocacy tooling</li>
+            <li>Product design for rural & mission-driven operators</li>
+            <li>Local economic development & advocacy tooling</li>
           </ul>
         </div>
         <div class="cred glass">
@@ -57,31 +69,62 @@
   }
   @media (min-width: 900px) {
     .about-grid {
-      grid-template-columns: 1.4fr 1fr;
+      grid-template-columns: 1.5fr 1fr;
       align-items: start;
     }
   }
   .about-main {
-    padding: 1.75rem 1.6rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .about-main {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+  }
+  .photo-wrap {
+    flex-shrink: 0;
+  }
+  .portrait {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 3px solid rgba(240, 193, 75, 0.55);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35), 0 0 20px rgba(240, 193, 75, 0.15);
+  }
+  @media (min-width: 640px) {
+    .portrait {
+      width: 180px;
+      height: 180px;
+    }
+  }
+  .about-text {
+    flex: 1;
   }
   .name {
     font-family: var(--font-display);
-    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-size: clamp(1.75rem, 4vw, 2.15rem);
     color: var(--gold);
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.3rem;
   }
   .role {
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     color: var(--muted);
     letter-spacing: 0.04em;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1rem;
   }
   .bio {
-    font-size: 1.02rem;
+    font-size: 0.98rem;
     color: var(--cream);
     opacity: 0.92;
-    margin-bottom: 1rem;
-    line-height: 1.7;
+    margin-bottom: 0.85rem;
+    line-height: 1.65;
   }
   .bio:last-child {
     margin-bottom: 0;
@@ -92,13 +135,13 @@
     gap: 1rem;
   }
   .cred {
-    padding: 1.25rem 1.3rem;
+    padding: 1.2rem 1.25rem;
   }
   .cred h3 {
     font-family: var(--font-display);
     font-size: 1.05rem;
     color: var(--gold);
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.6rem;
   }
   .cred ul {
     list-style: none;
@@ -106,9 +149,9 @@
     margin: 0;
   }
   .cred li {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     color: var(--muted);
-    padding: 0.3rem 0;
+    padding: 0.28rem 0;
     border-bottom: 1px solid rgba(240, 193, 75, 0.12);
   }
   .cred li:last-child {
