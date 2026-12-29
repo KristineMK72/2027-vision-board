@@ -40,7 +40,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Cosmic animated background */
+/* Cosmic animated background with gold sparkles */
 .cosmic {
   position: fixed;
   inset: 0;
@@ -52,27 +52,78 @@ body {
     radial-gradient(ellipse 70% 50% at 10% 70%, rgba(34, 211, 238, 0.08), transparent),
     linear-gradient(180deg, #050d1a 0%, #0b1a2e 50%, #12263a 100%);
   pointer-events: none;
+  overflow: hidden;
 }
 
+/* Layer 1 – soft distant stars */
 .cosmic::before {
   content: '';
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(1.5px 1.5px at 10% 20%, rgba(255,255,255,0.4), transparent),
-    radial-gradient(1px 1px at 30% 50%, rgba(240,193,75,0.5), transparent),
-    radial-gradient(1.5px 1.5px at 50% 15%, rgba(255,255,255,0.3), transparent),
-    radial-gradient(1px 1px at 70% 60%, rgba(167,139,250,0.4), transparent),
-    radial-gradient(1.5px 1.5px at 90% 30%, rgba(34,211,238,0.4), transparent),
-    radial-gradient(1px 1px at 15% 80%, rgba(255,255,255,0.25), transparent),
-    radial-gradient(1px 1px at 55% 90%, rgba(240,193,75,0.35), transparent),
-    radial-gradient(1.5px 1.5px at 85% 75%, rgba(255,255,255,0.3), transparent);
-  animation: twinkle 8s ease-in-out infinite alternate;
+    radial-gradient(1.5px 1.5px at 8% 12%, rgba(255,255,255,0.45), transparent),
+    radial-gradient(1px 1px at 18% 35%, rgba(240,193,75,0.55), transparent),
+    radial-gradient(1.5px 1.5px at 28% 8%, rgba(255,255,255,0.35), transparent),
+    radial-gradient(1px 1px at 38% 55%, rgba(240,193,75,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 48% 22%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1px 1px at 58% 70%, rgba(240,193,75,0.5), transparent),
+    radial-gradient(1.5px 1.5px at 68% 15%, rgba(255,255,255,0.3), transparent),
+    radial-gradient(1px 1px at 78% 48%, rgba(240,193,75,0.45), transparent),
+    radial-gradient(1.5px 1.5px at 88% 28%, rgba(255,255,255,0.35), transparent),
+    radial-gradient(1px 1px at 12% 78%, rgba(240,193,75,0.4), transparent),
+    radial-gradient(1px 1px at 42% 88%, rgba(255,255,255,0.3), transparent),
+    radial-gradient(1.5px 1.5px at 72% 82%, rgba(240,193,75,0.5), transparent),
+    radial-gradient(1px 1px at 92% 65%, rgba(255,255,255,0.35), transparent);
+  animation: twinkle 7s ease-in-out infinite alternate;
+}
+
+/* Layer 2 – brighter gold sparkles */
+.cosmic::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 5% 25%, rgba(240,193,75,0.85), transparent),
+    radial-gradient(1.5px 1.5px at 15% 60%, rgba(255,220,120,0.7), transparent),
+    radial-gradient(2px 2px at 25% 40%, rgba(240,193,75,0.9), transparent),
+    radial-gradient(1.5px 1.5px at 35% 10%, rgba(255,230,150,0.65), transparent),
+    radial-gradient(2.5px 2.5px at 45% 75%, rgba(240,193,75,0.8), transparent),
+    radial-gradient(1.5px 1.5px at 55% 30%, rgba(255,220,120,0.75), transparent),
+    radial-gradient(2px 2px at 65% 55%, rgba(240,193,75,0.85), transparent),
+    radial-gradient(1.5px 1.5px at 75% 18%, rgba(255,230,150,0.7), transparent),
+    radial-gradient(2px 2px at 85% 70%, rgba(240,193,75,0.9), transparent),
+    radial-gradient(1.5px 1.5px at 95% 40%, rgba(255,220,120,0.65), transparent),
+    radial-gradient(2px 2px at 10% 90%, rgba(240,193,75,0.75), transparent),
+    radial-gradient(1.5px 1.5px at 30% 85%, rgba(255,230,150,0.7), transparent),
+    radial-gradient(2.5px 2.5px at 50% 5%, rgba(240,193,75,0.8), transparent),
+    radial-gradient(1.5px 1.5px at 70% 95%, rgba(255,220,120,0.7), transparent),
+    radial-gradient(2px 2px at 90% 85%, rgba(240,193,75,0.85), transparent);
+  animation: sparkle 4.5s ease-in-out infinite alternate;
 }
 
 @keyframes twinkle {
-  0% { opacity: 0.6; }
+  0%   { opacity: 0.55; }
+  50%  { opacity: 0.85; }
   100% { opacity: 1; }
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  40% {
+    opacity: 0.95;
+    transform: scale(1.05);
+  }
+  70% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
 }
 
 .wrap {
